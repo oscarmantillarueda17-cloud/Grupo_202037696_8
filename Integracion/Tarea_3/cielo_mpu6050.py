@@ -26,8 +26,8 @@ registro_mpu = {
 }
 """
 
-# DICCIONARIO CORREGIDO
 
+# Funcion para obtener los registros del sensor
 def obtener_registros_mpu():
 
     registro_mpu = {
@@ -55,6 +55,7 @@ def obtener_registros_mpu():
     return registro_mpu
 
 
+# Funcion para mostrar los registros
 def mostrar_registros_mpu():
 
     registros = obtener_registros_mpu()

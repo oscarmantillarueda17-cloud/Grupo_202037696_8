@@ -1,6 +1,6 @@
-# ESCENARIO 3: Sistema de Bombeo Hidroeléctrico 
-# Sensor de nivel ultrasónico Microsonic 
- 
+# ESCENARIO 3: Sistema de Bombeo Hidroeléctrico
+# Sensor de nivel ultrasónico Microsonic
+
 def control_bombeo(max_lecturas=20):
     """
     Simula el control de nivel de un sistema de bombeo
